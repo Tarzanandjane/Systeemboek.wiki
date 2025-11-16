@@ -31,3 +31,21 @@ Welcome to the Systeemboek wiki!
 - System is symmetric: either partner can initiate relays.
 - Avoids miscommunication through fixed bid meanings.
 
+
+
+# Symmetric Relay Bridge Bidding System
+
+This repository documents a symmetric relay bidding system for contract bridge.
+
+## Overview
+- Symmetric relay: Partners use a structured sequence of bids to show hand features.
+- Each bid has a defined meaning; the system is designed to avoid ambiguity.
+- The system works for both opener and responder, maintaining symmetry.
+
+## Contents
+- Detailed bidding rules (`docs/bidding-system.md`)
+- Example hands and sequences (`docs/examples.md`)
+- Optional Python simulation (`src/`)
+- Flowcharts (`diagrams/`)
+
+## Example
