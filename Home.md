@@ -62,3 +62,4 @@ This repository documents a symmetric relay bidding system for contract bridge.
 
 ## Verder na 1♣-1♦
 1♥    &nbsp;&nbsp;&nbsp;&nbsp;Relay (19+ HCP)
+&nbsp;&nbsp;&nbsp;&nbsp;1♠
