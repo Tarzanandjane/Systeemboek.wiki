@@ -1,12 +1,5 @@
 Welcome to the Systeemboek wiki!
 
-| Bod  | Betekenis                  |
-|------|----------------------------|
-| 3♠️   | Vraagt naar controles      |
-| 3NT  | 3+ controles               |
-| 4♣   | 4 controles (Super Positive) |
-| 4♦   | 5+ controles               |
-
 
 # Symmetric Relay Structuur
 
