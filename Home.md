@@ -1,10 +1,3 @@
-<span style="color:red">♥</span>
-<span style="color:red">♦</span>
-<span style="color:black">♣</span>
-<span style="color:black">♠</span>
-
-♥️ ♦️ ♣️ ♠️
-♥️ ♦️ ♠️ ♣️
 Welcome to the Systeemboek wiki!
 
 | Bod  | Betekenis                  |
