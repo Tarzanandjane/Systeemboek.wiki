@@ -70,3 +70,9 @@ This repository documents a symmetric relay bidding system for contract bridge.
 | 1♣ – 1♦  | Negative response |
 | 1NT – 2♣ | Stayman |
 | 1♥ – 3♥  | Invitational raise |
+
+| Opener | Responder | Opener | Responder | Meaning                   |
+|--------|-----------|--------|-----------|---------------------------|
+| 1NT    | 2♣        | 2♦     | —         | Stayman                   |
+| 1NT    | 2♦        | 2♥     | —         | Transfer to ♥             |
+| 1NT    | 2♥        | 2♠     | —         | Transfer to ♠             |
