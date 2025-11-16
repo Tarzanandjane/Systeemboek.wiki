@@ -3,7 +3,6 @@ Welcome to the Systeemboek wiki!
 
 # Symmetric Relay Structuur
 
-## Controlevragen
 | Bod  | Betekenis                  |
 |------|----------------------------|
 | 3♠   | Vraagt naar controles      |
