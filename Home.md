@@ -60,4 +60,4 @@ This repository documents a symmetric relay bidding system for contract bridge.
 | 2♣  | Next relay for further shape clarification |
 
 
-# Verder na 1♣-1♥
+## Verder na 1♣-1♥
