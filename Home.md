@@ -63,3 +63,10 @@ This repository documents a symmetric relay bidding system for contract bridge.
 ## Verder na 1♣-1♦
 1♥    &nbsp;&nbsp;&nbsp;&nbsp;Relay (19+ HCP)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;1♠
+
+
+| Sequence | Meaning |
+|----------|---------|
+| 1♣ – 1♦  | Negative response |
+| 1NT – 2♣ | Stayman |
+| 1♥ – 3♥  | Invitational raise |
