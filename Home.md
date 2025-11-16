@@ -49,3 +49,15 @@ This repository documents a symmetric relay bidding system for contract bridge.
 - Flowcharts (`diagrams/`)
 
 ## Example
+
+
+
+
+
+| 1♣  | Opening, any shape |
+| 1♦  | Relay bid, asking for majors |
+| 1♥  | Responder shows 5+ hearts |
+| 2♣  | Next relay for further shape clarification |
+
+
+# Verder na 1♣-1♥
