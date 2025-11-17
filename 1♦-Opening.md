@@ -1,3 +1,19 @@
+<table border="0">
+  <tr>
+    <td>1♥</td>
+    <td>Rommelbod</td>
+  </tr>
+  <tr>
+    <td>1♠</td>
+    <td>4♥</td>
+  </tr>
+  <tr>
+    <td>1NT</td>
+    <td>11–13 BAL, geen 4♥</td>
+  </tr>
+</table>
+
+
 ## Antwoordenschema
 
 | Bod | | | | | Betekenis |
