@@ -13,6 +13,24 @@
   </tr>
 </table>
 
+<table border="0">
+  <tr>
+    <td>1♥</td>
+    <td>Rommelbod (alles wat nergens anders in past)</td>
+  </tr>
+  <tr>
+    <td>↳ 1♠</td>
+    <td>4♥</td>
+  </tr>
+  <tr>
+    <td>↳ 1NT</td>
+    <td>Gebalanceerd 11–13, geen 4♥</td>
+  </tr>
+  <tr>
+    <td>↳ 2x</td>
+    <td>Natuurlijk</td>
+  </tr>
+</table>
 
 ## Antwoordenschema
 
