@@ -11,8 +11,8 @@
 ### Verder na 1♦-1♠
 | | | | | | Betekenis |
 |---|---|---|---|---|----------|
-| 1NT |    | | | |Geen tweede kleur (mogelijk 5♣(332)|
-
+| 1NT | | | | | Geen tweede kleur (mogelijk 5♣(332) |
+| | 2♣ | | | | Relay |
 
 | 1♥ | Rommelbod |
 | ↳ 1♠ | 4♥ |
