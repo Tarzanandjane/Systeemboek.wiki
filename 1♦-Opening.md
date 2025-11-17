@@ -24,4 +24,5 @@
 |-----|-----------|
 | 1NT | Geen tweede kleur (mogelijk 5♣(332) |
 | ↳ 2♣ | Relay |
-| ↳↳ 1NT | Gebalanceerd met 11-13 HCP (minder dan 4♥ |
+| ↳↳ 1NT | 5♣(332) |
+| ↳↳↳ 2♣ | Relay |
