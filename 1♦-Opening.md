@@ -1,3 +1,17 @@
+| Opening | Response | Meaning                  |
+|---------|----------|--------------------------|
+| 1♥      | 1♠       | 4♥                       |
+|         | 1NT      | Balanced 11–13, <4♥      |
+|         | 2x       | Natural                  |
+| 1♠*     | 1NT      | 4/5♠ (not GF)           |
+|         | 2♣       | Stayman (5-4 or 5-5)    |
+|         | 2♦       | 6♥/♠ (8–11 HCP)         |
+|         | 2♥/2♠    | 6-card major, weak       |
+|         | 2NT      | Natural 11–12 HCP        |
+|         | 3♣/3♦    | 6-card minor INV         |
+|         | 3♥/3♠    | 7-card major INV         |
+|         | 3NT      | To play                  |
+
 ![Relay 1♦](Systeemboek/1R Opening.svg)
 
 1♥ — Rommelbod  
