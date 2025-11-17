@@ -8,6 +8,7 @@
 | ↳ 2x | Natuurlijk |
 | 1♠ | Game Forcing Relay |
 
+
 | **↳ 1NT** | 4/5♠, onder GF |
 | **↳ 1NT** | 4/5♠, onder GF |
 | **1♠*** | Game Forcing Relay |
