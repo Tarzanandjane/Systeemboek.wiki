@@ -8,7 +8,7 @@
 | ↳ 2x | Natuurlijk |
 | 1♠ | Game Forcing Relay |
 
-### Verder na 1♦-1♠ (Optie 1)
+### Verder na 1♦-1♠ 
 | | | | | | Betekenis |
 |---|---|---|---|---|----------|
 | 1NT | | | | | Geen tweede kleur (mogelijk 5♣(332) |
@@ -19,10 +19,4 @@
 | | | | | 3♦ | 3=2=3=5 |
 | | | | | 3♥ | 3=3=2=5 |
 
-### Verder na 1♦-1♠ (Optie 1)
-| Bod | Betekenis |
-|-----|-----------|
-| 1NT | Geen tweede kleur (mogelijk 5♣(332) |
-| ↳ 2♣ | Relay |
-| ↳↳ 1NT | 5♣(332) |
-| ↳↳↳ 2♣ | Relay |
+
