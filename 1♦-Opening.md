@@ -8,5 +8,4 @@
 | ↳ 2x | Natuurlijk |
 | 1♠ | Game Forcing Relay |
 
-
 ### Verder na 1♦-1♠
