@@ -9,8 +9,11 @@
 | 1♠ | Game Forcing Relay |
 
 ### Verder na 1♦-1♠
-| | | | Betekenis |
-|---|---|---|-----------|
+| | | | | | Betekenis |
+|---|---|---|---|---|-----------|
+
+
+
 | 1♥ | Rommelbod |
 | ↳ 1♠ | 4♥ |
 | ↳ 1NT | Gebalanceerd met 11-13 HCP (minder dan 4♥ |
