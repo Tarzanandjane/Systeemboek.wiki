@@ -9,7 +9,7 @@
 | 1♠ | Game Forcing Relay |
 
 ### Verder na 1♦-1♠ 
-| | | | | | Betekenis |
+| Bod | | | | | Betekenis |
 |---|---|---|---|---|----------|
 | 1NT | | | | | Geen tweede kleur (mogelijk 5♣(332) |
 | | 2♣ | | | | Relay |
