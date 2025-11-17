@@ -9,4 +9,4 @@
 | 1♠ | Game Forcing Relay |
 
 
-### Verder
+### Verder na 1♦-1♠
