@@ -1,54 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" font-family="Arial, sans-serif" font-size="14">
-  <!-- Achtergrond -->
-  <rect width="100%" height="100%" fill="#ffffff"/>
+1♥ — Rommelbod  
+↳ 1♠ — 4♥  
+↳ 1NT — 11–13 BAL, geen 4♥  
+↳ 2x — Natuurlijk  
 
-  <!-- Titel -->
-  <text x="20" y="30" font-size="18" font-weight="bold">Relaystructuur na 1♥</text>
-
-  <!-- Kolomtitels -->
-  <text x="20" y="60" font-weight="bold">Bod</text>
-  <text x="200" y="60" font-weight="bold">Betekenis</text>
-
-  <!-- Rijen -->
-  <text x="20" y="90">1♥</text>
-  <text x="200" y="90">Rommelbod (alles wat nergens anders in past)</text>
-
-  <text x="20" y="120">↳ 1♠</text>
-  <text x="200" y="120">4♥</text>
-
-  <text x="20" y="150">↳ 1NT</text>
-  <text x="200" y="150">Gebalanceerd 11–13 HCP (minder dan 4♥)</text>
-
-  <text x="20" y="180">↳ 2x</text>
-  <text x="200" y="180">Natuurlijk</text>
-
-  <text x="20" y="210">1♠*</text>
-  <text x="200" y="210">GF Relay</text>
-
-  <text x="20" y="240">↳ 1NT</text>
-  <text x="200" y="240">4/5♠ (minder dan GF)</text>
-
-  <text x="20" y="270">↳ 2♣</text>
-  <text x="200" y="270">Stayman (meestal 5-4 of 5-5 met 8–11 HCP)</text>
-
-  <text x="20" y="300">↳ 2♦</text>
-  <text x="200" y="300">6♥/♠ (8–11 HCP)</text>
-
-  <text x="20" y="330">↳ 2♥ / 2♠</text>
-  <text x="200" y="330">6♥/♠ (≤7 HCP)</text>
-
-  <text x="20" y="360">↳ 2NT</text>
-  <text x="200" y="360">Natuurlijk (11–12 HCP)</text>
-
-  <text x="20" y="390">↳ 3♣ / 3♦</text>
-  <text x="200" y="390">6♣ / 6♦ (INV)</text>
-
-  <text x="20" y="420">↳ 3♥ / 3♠</text>
-  <text x="200" y="420">7♥ / 7♠ (INV)</text>
-
-  <text x="20" y="450">↳ 3NT</text>
-  <text x="200" y="450">Om te spelen</text>
-<
+1♠* — GF Relay  
+↳ 1NT — 4/5♠  
+↳ 2♣ — Stayman (8–11)  
+↳ 2♦ — 6♥/♠ (8–11)  
+↳ 2♥/2♠ — 6-kaart, ≤7 HCP  
+↳ 2NT — Natuurlijk  
+↳ 3♣/3♦ — 6-kaart INV  
+↳ 3♥/3♠ — 7-kaart INV  
+↳ 3NT — Om te spelen
 
 
 ## Antwoordenschema
