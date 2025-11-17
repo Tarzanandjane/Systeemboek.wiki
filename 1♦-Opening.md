@@ -1,5 +1,10 @@
 ## Antwoordenschema
 
+| Bod | | | | | Betekenis |
+|---|---|---|---|---|----------|
+| 1♥ | | | | | Rommelbod |
+| 1♠ | | | | | Game Forcing Relay |
+
 | Bod | Betekenis |
 |-----|-----------|
 | 1♥ | Rommelbod |
