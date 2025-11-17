@@ -2,6 +2,7 @@
 
 | Bod | Betekenis |
 |-----|-----------|
+| 1♥ | Game Forcing Relay |
 | **1♠*** | Game Forcing Relay |
 | **↳ 1NT** | 4/5♠, onder GF |
 | **↳ 2♣** | Stayman; meestal 5-4 of 5-5 in majors, 8–11 HCP |
