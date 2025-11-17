@@ -4,6 +4,10 @@
 |-----|-----------|
 | 1♥ | Rommelbod |
 | ↳ 1♠ | 4♥ |
+| ↳ 1NT | Gebalanceerd met 11-13 HCP (minder dan 4♥ |
+
+
+
 | **↳ 1NT** | 4/5♠, onder GF |
 | **↳ 1NT** | 4/5♠, onder GF |
 | **1♠*** | Game Forcing Relay |
