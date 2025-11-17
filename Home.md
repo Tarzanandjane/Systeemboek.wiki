@@ -76,3 +76,43 @@ This repository documents a symmetric relay bidding system for contract bridge.
 | 1NT    | 2♣        | 2♦     | —         | Stayman                   |
 | 1NT    | 2♦        | 2♥     | —         | Transfer to ♥             |
 | 1NT    | 2♥        | 2♠     | —         | Transfer to ♠             |
+
+
+
+# Relay na 1♣ (Sterke Opening)
+
+Opening 1♣ = 16+ elke verdeling.
+
+## Antwoordstructuur
+
+### 1♦ = Relay (0–7, of elke zwakke hand)
+Partner beschrijft:
+
+| Bieding | Betekenis |
+|--------|-----------|
+| **1♥** | 16–18, gebalanceerd |
+| **1♠** | 19–21, gebalanceerd |
+| **1NT** | 22+, gebalanceerd |
+| **2♣** | 5+♣ ongebalanceerd |
+| **2♦** | 5+♦ ongebalanceerd |
+| **2♥** | 5+♥ ongebalanceerd |
+| **2♠** | 5+♠ ongebalanceerd |
+| **2NT** | 6m of 5-5 minors |
+
+### Vervolgrelay na 1♥ / 1♠ / 1NT (balanced hands)
+
+Relay = volgende stap.
+
+Voorbeeld na 1♣ – 1♦ – 1♥:
+- **1♠ = relay**
+- Antwoorden:
+
+| Bieding | Betekenis |
+|--------|-----------|
+| 1NT | 5m 332 |
+| 2♣  | 4-4 majors |
+| 2♦  | 5♦ 332 |
+| 2♥  | 5♥ 322 |
+| 2♠  | 5♠ 332 |
+| 2NT | 6m |
+| 3♣  | 5-5 majors |
